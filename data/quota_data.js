@@ -26069,12 +26069,11 @@
 
 
 
-
  {
   "Airport_Airline": "ADD-ET",
   "Dest": "ADD",
   "AirlineCode": "ET",
-  "Quota": 23,
+  "Quota": 20,
   "Year": "2026",
   "Month": "12"
  },
@@ -26082,7 +26081,7 @@
   "Airport_Airline": "AMS-KL",
   "Dest": "AMS",
   "AirlineCode": "KL",
-  "Quota": 132,
+  "Quota": 118,
   "Year": "2026",
   "Month": "12"
  },
@@ -26090,7 +26089,7 @@
   "Airport_Airline": "AMS-SK",
   "Dest": "AMS",
   "AirlineCode": "SK",
-  "Quota": 79,
+  "Quota": 71,
   "Year": "2026",
   "Month": "12"
  },
@@ -26098,7 +26097,7 @@
   "Airport_Airline": "ARN-SK",
   "Dest": "ARN",
   "AirlineCode": "SK",
-  "Quota": 39,
+  "Quota": 33,
   "Year": "2026",
   "Month": "12"
  },
@@ -26106,7 +26105,7 @@
   "Airport_Airline": "ATL-SK",
   "Dest": "ATL",
   "AirlineCode": "SK",
-  "Quota": 100,
+  "Quota": 47,
   "Year": "2026",
   "Month": "12"
  },
@@ -26114,7 +26113,7 @@
   "Airport_Airline": "AUH-EY",
   "Dest": "AUH",
   "AirlineCode": "EY",
-  "Quota": 42,
+  "Quota": 21,
   "Year": "2026",
   "Month": "12"
  },
@@ -26122,7 +26121,7 @@
   "Airport_Airline": "BEG-JU",
   "Dest": "BEG",
   "AirlineCode": "JU",
-  "Quota": 39,
+  "Quota": 35,
   "Year": "2026",
   "Month": "12"
  },
@@ -26130,7 +26129,7 @@
   "Airport_Airline": "BKK-TG",
   "Dest": "BKK",
   "AirlineCode": "TG",
-  "Quota": 58,
+  "Quota": 23,
   "Year": "2026",
   "Month": "12"
  },
@@ -26138,7 +26137,7 @@
   "Airport_Airline": "BOS-SK",
   "Dest": "BOS",
   "AirlineCode": "SK",
-  "Quota": 100,
+  "Quota": 70,
   "Year": "2026",
   "Month": "12"
  },
@@ -26146,7 +26145,7 @@
   "Airport_Airline": "BRU-SK",
   "Dest": "BRU",
   "AirlineCode": "SK",
-  "Quota": 33,
+  "Quota": 30,
   "Year": "2026",
   "Month": "12"
  },
@@ -26154,7 +26153,7 @@
   "Airport_Airline": "BRU-SN",
   "Dest": "BRU",
   "AirlineCode": "SN",
-  "Quota": 24,
+  "Quota": 21,
   "Year": "2026",
   "Month": "12"
  },
@@ -26162,7 +26161,7 @@
   "Airport_Airline": "CAI-MS",
   "Dest": "CAI",
   "AirlineCode": "MS",
-  "Quota": 27,
+  "Quota": 24,
   "Year": "2026",
   "Month": "12"
  },
@@ -26170,7 +26169,7 @@
   "Airport_Airline": "CDG-AF",
   "Dest": "CDG",
   "AirlineCode": "AF",
-  "Quota": 113,
+  "Quota": 88,
   "Year": "2026",
   "Month": "12"
  },
@@ -26178,7 +26177,7 @@
   "Airport_Airline": "CDG-SK",
   "Dest": "CDG",
   "AirlineCode": "SK",
-  "Quota": 99,
+  "Quota": 77,
   "Year": "2026",
   "Month": "12"
  },
@@ -26186,7 +26185,7 @@
   "Airport_Airline": "DOH-QR",
   "Dest": "DOH",
   "AirlineCode": "QR",
-  "Quota": 170,
+  "Quota": 188,
   "Year": "2026",
   "Month": "12"
  },
@@ -26194,7 +26193,7 @@
   "Airport_Airline": "DUB-FR",
   "Dest": "DUB",
   "AirlineCode": "FR",
-  "Quota": 9,
+  "Quota": 11,
   "Year": "2026",
   "Month": "12"
  },
@@ -26202,7 +26201,7 @@
   "Airport_Airline": "DUB-SK",
   "Dest": "DUB",
   "AirlineCode": "SK",
-  "Quota": 14,
+  "Quota": 15,
   "Year": "2026",
   "Month": "12"
  },
@@ -26210,7 +26209,7 @@
   "Airport_Airline": "DXB-EK",
   "Dest": "DXB",
   "AirlineCode": "EK",
-  "Quota": 167,
+  "Quota": 108,
   "Year": "2026",
   "Month": "12"
  },
@@ -26218,7 +26217,7 @@
   "Airport_Airline": "FCO-D8",
   "Dest": "FCO",
   "AirlineCode": "D8",
-  "Quota": 5,
+  "Quota": 4,
   "Year": "2026",
   "Month": "12"
  },
@@ -26226,7 +26225,7 @@
   "Airport_Airline": "FCO-FR",
   "Dest": "FCO",
   "AirlineCode": "FR",
-  "Quota": 7,
+  "Quota": 6,
   "Year": "2026",
   "Month": "12"
  },
@@ -26234,7 +26233,7 @@
   "Airport_Airline": "FCO-SK",
   "Dest": "FCO",
   "AirlineCode": "SK",
-  "Quota": 11,
+  "Quota": 10,
   "Year": "2026",
   "Month": "12"
  },
@@ -26242,7 +26241,7 @@
   "Airport_Airline": "FRA-LH",
   "Dest": "FRA",
   "AirlineCode": "LH",
-  "Quota": 77,
+  "Quota": 84,
   "Year": "2026",
   "Month": "12"
  },
@@ -26250,7 +26249,7 @@
   "Airport_Airline": "HEL-AY",
   "Dest": "HEL",
   "AirlineCode": "AY",
-  "Quota": 58,
+  "Quota": 57,
   "Year": "2026",
   "Month": "12"
  },
@@ -26258,7 +26257,7 @@
   "Airport_Airline": "IAD-SK",
   "Dest": "IAD",
   "AirlineCode": "SK",
-  "Quota": 75,
+  "Quota": 77,
   "Year": "2026",
   "Month": "12"
  },
@@ -26266,7 +26265,7 @@
   "Airport_Airline": "ICN-SK",
   "Dest": "ICN",
   "AirlineCode": "SK",
-  "Quota": 58,
+  "Quota": 44,
   "Year": "2026",
   "Month": "12"
  },
@@ -26274,7 +26273,7 @@
   "Airport_Airline": "IST-TK",
   "Dest": "IST",
   "AirlineCode": "TK",
-  "Quota": 208,
+  "Quota": 202,
   "Year": "2026",
   "Month": "12"
  },
@@ -26282,7 +26281,7 @@
   "Airport_Airline": "JFK-SK",
   "Dest": "JFK",
   "AirlineCode": "SK",
-  "Quota": 61,
+  "Quota": 36,
   "Year": "2026",
   "Month": "12"
  },
@@ -26290,7 +26289,7 @@
   "Airport_Airline": "KEF-FI",
   "Dest": "KEF",
   "AirlineCode": "FI",
-  "Quota": 58,
+  "Quota": 61,
   "Year": "2026",
   "Month": "12"
  },
@@ -26298,7 +26297,7 @@
   "Airport_Airline": "LHR-BA",
   "Dest": "LHR",
   "AirlineCode": "BA",
-  "Quota": 112,
+  "Quota": 91,
   "Year": "2026",
   "Month": "12"
  },
@@ -26306,7 +26305,7 @@
   "Airport_Airline": "LHR-SK",
   "Dest": "LHR",
   "AirlineCode": "SK",
-  "Quota": 100,
+  "Quota": 82,
   "Year": "2026",
   "Month": "12"
  },
@@ -26314,7 +26313,7 @@
   "Airport_Airline": "LIS-TP",
   "Dest": "LIS",
   "AirlineCode": "TP",
-  "Quota": 39,
+  "Quota": 36,
   "Year": "2026",
   "Month": "12"
  },
@@ -26322,7 +26321,7 @@
   "Airport_Airline": "MAD-IB",
   "Dest": "MAD",
   "AirlineCode": "IB",
-  "Quota": 18,
+  "Quota": 17,
   "Year": "2026",
   "Month": "12"
  },
@@ -26338,7 +26337,7 @@
   "Airport_Airline": "MUC-LH",
   "Dest": "MUC",
   "AirlineCode": "LH",
-  "Quota": 90,
+  "Quota": 91,
   "Year": "2026",
   "Month": "12"
  },
@@ -26346,7 +26345,7 @@
   "Airport_Airline": "ORD-SK",
   "Dest": "ORD",
   "AirlineCode": "SK",
-  "Quota": 61,
+  "Quota": 30,
   "Year": "2026",
   "Month": "12"
  },
@@ -26354,7 +26353,7 @@
   "Airport_Airline": "OSL-SK",
   "Dest": "OSL",
   "AirlineCode": "SK",
-  "Quota": 39,
+  "Quota": 32,
   "Year": "2026",
   "Month": "12"
  },
@@ -26362,7 +26361,7 @@
   "Airport_Airline": "PEK-CA",
   "Dest": "PEK",
   "AirlineCode": "CA",
-  "Quota": 58,
+  "Quota": 45,
   "Year": "2026",
   "Month": "12"
  },
@@ -26370,7 +26369,7 @@
   "Airport_Airline": "PVG-MU",
   "Dest": "PVG",
   "AirlineCode": "MU",
-  "Quota": 58,
+  "Quota": 37,
   "Year": "2026",
   "Month": "12"
  },
@@ -26386,7 +26385,7 @@
   "Airport_Airline": "SIN-SQ",
   "Dest": "SIN",
   "AirlineCode": "SQ",
-  "Quota": 57,
+  "Quota": 15,
   "Year": "2026",
   "Month": "12"
  },
@@ -26394,7 +26393,7 @@
   "Airport_Airline": "VIE-OS",
   "Dest": "VIE",
   "AirlineCode": "OS",
-  "Quota": 116,
+  "Quota": 120,
   "Year": "2026",
   "Month": "12"
  },
@@ -26402,7 +26401,7 @@
   "Airport_Airline": "WAW-LO",
   "Dest": "WAW",
   "AirlineCode": "LO",
-  "Quota": 20,
+  "Quota": 32,
   "Year": "2026",
   "Month": "12"
  },
@@ -26410,7 +26409,7 @@
   "Airport_Airline": "WAW-SK",
   "Dest": "WAW",
   "AirlineCode": "SK",
-  "Quota": 19,
+  "Quota": 30,
   "Year": "2026",
   "Month": "12"
  },
@@ -26418,7 +26417,7 @@
   "Airport_Airline": "YYZ-AC",
   "Dest": "YYZ",
   "AirlineCode": "AC",
-  "Quota": 14,
+  "Quota": 10,
   "Year": "2026",
   "Month": "12"
  },
@@ -26426,7 +26425,7 @@
   "Airport_Airline": "YYZ-SK",
   "Dest": "YYZ",
   "AirlineCode": "SK",
-  "Quota": 13,
+  "Quota": 10,
   "Year": "2026",
   "Month": "12"
  },
@@ -26434,7 +26433,7 @@
   "Airport_Airline": "ZRH-LX",
   "Dest": "ZRH",
   "AirlineCode": "LX",
-  "Quota": 40,
+  "Quota": 47,
   "Year": "2026",
   "Month": "12"
  },
@@ -26442,7 +26441,7 @@
   "Airport_Airline": "ZRH-SK",
   "Dest": "ZRH",
   "AirlineCode": "SK",
-  "Quota": 37,
+  "Quota": 43,
   "Year": "2026",
   "Month": "12"
  },
@@ -26450,7 +26449,7 @@
   "Airport_Airline": "BOM-SK",
   "Dest": "BOM",
   "AirlineCode": "SK",
-  "Quota": 70,
+  "Quota": 32,
   "Year": "2026",
   "Month": "12"
  }
