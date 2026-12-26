@@ -1542,6 +1542,39 @@ function prepareInterviewData() {
         if ((quota_data_temp[i].Dest == "PEK")) {
           quota_data_temp[i].Quota = quota_data_temp[i].Quota + 30;
         }   
+
+        if ((quota_data_temp[i].Dest == "DOH")) {
+          quota_data_temp[i].Quota = quota_data_temp[i].Quota + 30;
+        }   
+
+        if ((quota_data_temp[i].Dest == "DXB")) {
+          quota_data_temp[i].Quota = quota_data_temp[i].Quota + 30;
+        }   
+
+        if ((quota_data_temp[i].Dest == "CAI")) {
+          quota_data_temp[i].Quota = quota_data_temp[i].Quota + 10;
+        }           
+
+        if ((quota_data_temp[i].Dest == "ATL")) {
+          quota_data_temp[i].Quota = quota_data_temp[i].Quota + 15;
+        }   
+
+        if ((quota_data_temp[i].Dest == "BOS")) {
+          quota_data_temp[i].Quota = quota_data_temp[i].Quota + 15;
+        }            
+
+        if ((quota_data_temp[i].Airport_Airline == "ARN-SK")) {
+          quota_data_temp[i].Quota = quota_data_temp[i].Quota + 20;
+        }     
+
+        if ((quota_data_temp[i].Dest == "YYC")) {
+          quota_data_temp[i].Quota = quota_data_temp[i].Quota + 20;
+        }      
+
+        if ((quota_data_temp[i].Airport_Airline == "IST-TK")) {
+          quota_data_temp[i].Quota = quota_data_temp[i].Quota + 30;
+        }     
+
       }    
             
     quota_data.push(quota_data_temp[i]);
