@@ -57,6 +57,11 @@
           const listSearchHandler = () => {
             console.log("Current Page Index: ", api.fn.getCurrentPageIndex() );
             
+            if ( api.fn.getCurrentPageIndex()==0) {
+              api.fn.answers({user_token: "tmpcphaa09f4ec-cca4-4f89-b053-0a5f1e71ffd6"});
+            }
+
+
             if (api.fn.getCurrentPageIndex() ===2) { 
               show_flight_search_box();
             } else {

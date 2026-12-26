@@ -1483,7 +1483,7 @@ function prepareInterviewData() {
         }        
       }         
 
-   if (currentMonth == "12-2026") 
+      if (currentMonth == "12-2026") 
       {
 
         if ((quota_data_temp[i].Dest == "DXB")) {
