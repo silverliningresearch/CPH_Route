@@ -171,6 +171,11 @@ function initCurrentTimeVars() {
       total_quota = 3000;
       break;  
 
+    case "01-2027":
+    case "02-2027":                    
+    case "03-2027":        
+      total_quota = 3000;
+      break;  
       
     default:
       total_quota = 99;
